@@ -40,6 +40,12 @@ DMARC reporting at scale is noisy and easy to mishandle. Teams need a **structur
 - **Edge / reverse proxy** — Nginx in the documented compose topology.
 - **Payments** — Stripe server integration and webhooks (implementation private).
 
+## Architecture Diagram
+
+Ingestion to UI and billing (conceptual; no mailbox or host identifiers).
+
+![Architecture Diagram](./assets/architecture.svg)
+
 ## Tech Stack
 
 - **Backend:** Node.js 18+, TypeScript, NestJS, TypeORM, BullMQ, JWT, OAuth 2.0.
